@@ -74,7 +74,7 @@ Opsional
 ```bash
 APP_NAME=Laravel
 APP_ENV=local
-APP_KEY=base64:QGRW4K7UVzS2M5HE2ZCLlUuiCtOIzRSfb38iWApkphE=
+APP_KEY=
 APP_DEBUG=true
 APP_URL=http://example-app.test
 ```
