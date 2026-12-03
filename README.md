@@ -51,17 +51,6 @@ git clone https://github.com/UrRafiFirdaus/hamidahlaundry.git
 
 ### Setup Aplikasi
 
-Jalankan perintah
-
-```bash
-composer update
-```
-
-atau:
-
-```bash
-composer install
-```
 
 Copy file .env dari .env.example
 
@@ -97,6 +86,18 @@ MIDTRANS_MERCHANT_ID=
 MIDTRANS_SERVER_KEY=
 MIDTRANS_CLIENT_KEY=
 MIDTRANS_IS_PRODUCTION=false
+```
+
+Jalankan perintah
+
+```bash
+composer update
+```
+
+atau:
+
+```bash
+composer install
 ```
 
 Generate key
