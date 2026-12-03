@@ -90,6 +90,15 @@ APP_DEBUG=true
 APP_URL=http://example-app.test
 ```
 
+Opsional untuk menjalankan Payment Gateway dari Midtrans
+
+```bash
+MIDTRANS_MERCHANT_ID=
+MIDTRANS_SERVER_KEY=
+MIDTRANS_CLIENT_KEY=
+MIDTRANS_IS_PRODUCTION=false
+```
+
 Generate key
 
 ```bash
