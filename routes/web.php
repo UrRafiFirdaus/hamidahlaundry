@@ -52,7 +52,7 @@ Route::group(['middleware' => 'auth'], function() {
         Route::get('/setting/first', [SettingController::class, 'show'])->name('setting.show');
         Route::post('/setting', [SettingController::class, 'update'])->name('setting.update');
 
-         Route::get('/tampilan-web', [LandingSettingController::class, 'index'])->name('landing_setting.index');
+        Route::get('/tampilan-web', [LandingSettingController::class, 'index'])->name('landing_setting.index');
         Route::post('/tampilan-web', [LandingSettingController::class, 'update'])->name('landing_setting.update');
         Route::post('/tampilan-web/layanan', [LandingSettingController::class, 'layananStore'])->name('landing_setting.layanan.store');
         Route::put('/tampilan-web/layanan/{id}', [LandingSettingController::class, 'layananUpdate'])->name('landing_setting.layanan.update');
