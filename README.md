@@ -4,7 +4,7 @@
 
 ## Tentang Aplikasi
 
-Aplikasi Hamidah Laundry adalah aplikasi yang digunakan untuk mengelola transaksi pada sebuah laundry oleh admin kasir. Aplikasi ini dibuat menggunakan Laravel v10.\* dan minimal PHP 8.0 jadi apabila pada saat proses instalasi atau penggunaan terdapat error atau bug kemungkinan karena versi dari PHP yang tidak support.
+Aplikasi Hamidah Laundry adalah aplikasi yang digunakan untuk mengelola transaksi pada sebuah laundry oleh admin kasir. Aplikasi ini dibuat menggunakan Laravel v10.\* , AdminLTE4 dan minimal PHP 8.0 jadi apabila pada saat proses instalasi atau penggunaan terdapat error atau bug kemungkinan karena versi dari PHP yang tidak support.
 
 ### Beberapa Fitur yang tersedia:
 
@@ -29,13 +29,13 @@ Aplikasi Hamidah Laundry adalah aplikasi yang digunakan untuk mengelola transaks
 - User (Administrator, Kasir)
 - Grafik ChartJS pada Dashboard
 - Manajemen Tampilan Website / Landing Page
-- update / custom hero / banner website
-- update layanan yang tersedia
+  - Update / Custom hero / Banner website
+  - Update daftar layanan yang tersedia
 - Landing page
-- Cek Status Laundry
-- Pembayaran NonTunai / Payment Gateway
-- Daftar Layanan
-- Chat Admin
+  - Cek Status Laundry
+  - Pembayaran NonTunai / Payment Gateway
+  - Daftar Layanan
+  - Chat Admin
 
 ## Instalasi
 
